@@ -39,7 +39,7 @@ class Drive_Capabilities {
 					'level'   => 2,
 					'pattern' => '',
 				],
-				'heading_seeds' => 'FAQ, Frequently Asked Questions, Часті питання',
+				'heading_seeds' => 'FAQ, Frequently Asked Questions, Key Takeaways, Часті питання',
 				'prompt'        => 'H2 = FAQ section (any language — set the title in Drive Patterns). Each H3 is a question; paragraphs and lists under it are the answer. Pin the wrap in Incoming to remap.',
 				'auto'          => false,
 				'manual'        => true,
